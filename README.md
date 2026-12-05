@@ -21,7 +21,7 @@ My goal is to build understanding rather than just a collection of fixes.
 ## Repository Structure
 
 
-```text
+```
 Personal_notes
 |
 |    Knowledge-Base/
@@ -52,7 +52,11 @@ Personal_notes
 |    |
 |    |___ Device issue
 |    |     |-- My_smartphone
-|    |     |    |__ Can't_open_camera_check_your_phone.md
+|    |     |    |-- Can't_open_camera_check_your_phone.md
+|    |     |
+|    |     |-- RK71 Keyboard – Troubleshooting Note
+|    |     |    |-- Keyboard Not Responding
+                        |--> (https://app.notion.com/p/RK71-keyboard-stopped-responding-No-keys-were-working-when-typing-42de6f1717e980e4a2b4fc88b9eb177f?source=copy_link)
 |    |
 |    │
 |    ├── Backend/
@@ -74,7 +78,6 @@ Personal_notes
 │
 └── README.md
 ```
-
 
 ---
 
